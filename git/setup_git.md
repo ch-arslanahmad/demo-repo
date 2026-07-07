@@ -51,7 +51,7 @@ ssh-keygen -t ed25519 -C "your_email@example.com"
 * Press Enter to accept default file location.
 * Optional: add a passphrase (more secure).
 
-![Generating SSH key](img/step-2(ssh).png)
+![Generating SSH key](img/step_2(ssh).png)
 
 ---
 
@@ -135,13 +135,3 @@ You can do `git` operations over `SSH`.
 
 > [!NOTE]
 > `clone` was told as an example, this is not limited to only `clone` rather concerning reading, modifying, any private or restricted repository.
-
-
-
----
-
-***REMOVED***
-
-
-
-
