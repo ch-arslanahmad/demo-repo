@@ -8,10 +8,11 @@ It is a powerful tool that allows you to manage your repositories, issues, pull 
 
 ## Features
 
-- [x] Create and manage repositories (local to remote, and vice versa)
+- [x] Create and manage repositories (local to remote, public/private, and vice versa)
 - [x] Create and manage issues and pull requests
 - [x] View and manage notifications
 - [x] Clone repositories and manage local branches
+- [x] Delete a repo
 
 ## Install
 
@@ -51,10 +52,10 @@ gh repo create knowledge-mcp --source=. --public --push --clone=false
 
 Flags:
 
-- `--source=.` — use current dir as source
-- `--public` — public repo (use --private for private)
-- `--push` — push immediately after create
-- `--clone=false` — don't clone locally after
+- `--source=.`, use current dir as source
+- `--public`, public repo (use --private for private)
+- `--push`, push immediately after create
+- `--clone=false`, don't clone locally after
 
 ## Change visibility of a repo
 
@@ -63,8 +64,52 @@ Change remote repo visibility.
 For example to make the repo private, run the following command:
 
 ```bash
-
 gh repo edit --visibility private # if you are in the repo folder (locally)
 gh repo edit ch-arslanahmad/knowledge-mcp --visibility private  # by username/repo-name
-
 ```
+
+> [!WARNING]
+> To make a repo public, you must also pass `--accept-visibility-change-consequences` flag, otherwise it will fail with an error.:
+>
+> ```bash
+> gh repo edit --visibility public --accept-visibility-change-consequences
+> ```
+
+## Delete a Repository
+
+It is easier (hence dangerous) to delete a repository (if you have permission),
+
+```shell
+gh repo delete username/repo-name        # asks for confirmation
+gh repo delete username/repo-name --yes  # no confirmation
+```
+
+## View and manage Issues of a repo
+
+```bash
+gh issue create      # open a new issue
+gh issue list        # list issues
+gh issue view <n>      # show one issue
+gh issue comment <n>    # comment on an issue
+gh issue close <n>       # close it
+gh issue reopen <n>       # reopen it
+gh issue edit  <n>       # edit title/body/labels
+gh issue delete <n>     # delete it
+```
+
+## View and manage PRs of a repo
+
+````bash
+gh pr create         # open a pull request
+gh pr list           # list pull requests
+gh pr view           # show one PR (on branch by default otherwise mention PR number)
+gh pr checkout       # switch to the PR's branch locally
+gh pr diff           # show the PR's changes
+gh pr checks         # CI status for the PR
+gh pr review         # approve or request changes
+gh pr merge          # merge it
+gh pr ready          # mark a draft as ready for review
+gh pr close          # close without merging
+gh pr edit           # edit title/body
+```f
+````

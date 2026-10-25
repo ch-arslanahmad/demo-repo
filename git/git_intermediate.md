@@ -77,7 +77,7 @@ For convienience, you can create an alias for this command.
 git remote -v
 ```
 
-It return info regarding remote info, good for [upstream and downstreaming](~/Desktop/github/demo-repo/git/syncing_local_and_remote.md).
+It return info regarding remote info, good for [upstream and downstreaming](syncing_local_and_remote.md).
 ```
 
 
