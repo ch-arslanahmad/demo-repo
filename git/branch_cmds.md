@@ -1,14 +1,14 @@
 # Git Branch Commands
 
 > [!NOTE]
-> Have a basic understading of Git branches before moving to branch commands. You can learn that here: [Git Branches Basics](branches_basics.md)
+> Have a basic understading of Git branches before moving to branch commands. You can learn that here: [Git Branches Basics](branch_basics.md)
 
 The following are some common Git branch commands:
 
 ## See all Branches
 To see all branches in your repository, use the following command:
 
-```bash 
+```bash
 git branch
 
 # See all branches (including remote)
@@ -18,7 +18,7 @@ git branch -a
 ## See Current Branch
 
 ```bash
-git branch --show-current 
+git branch --show-current
 
 git status # also shows current branch
 ```
