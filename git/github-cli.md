@@ -99,7 +99,7 @@ gh issue delete <n>     # delete it
 
 ## View and manage PRs of a repo
 
-````bash
+```bash
 gh pr create         # open a pull request
 gh pr list           # list pull requests
 gh pr view           # show one PR (on branch by default otherwise mention PR number)
@@ -111,5 +111,14 @@ gh pr merge          # merge it
 gh pr ready          # mark a draft as ready for review
 gh pr close          # close without merging
 gh pr edit           # edit title/body
-```f
-````
+```
+
+### View and manage workflows (CI, Github Actions) of a repo
+
+```bash
+gh run list # see all runs in a repo
+gh run view 45013179247 --log-failed # see a repo, failed workflow log
+gh workflow view # shows all workflows, CI runs happened inside the repo.
+
+gh workflow view ci.yml --ref feat/ci-and-git-hooks --yaml # fetches the full YAML file of the repo of branch
+```
