@@ -13,6 +13,7 @@ It is a powerful tool that allows you to manage your repositories, issues, pull 
 - [x] View and manage notifications
 - [x] Clone repositories and manage local branches
 - [x] Delete a repo
+- [x] plugins
 
 ## Install
 
@@ -121,4 +122,16 @@ gh run view 45013179247 --log-failed # see a repo, failed workflow log
 gh workflow view # shows all workflows, CI runs happened inside the repo.
 
 gh workflow view ci.yml --ref feat/ci-and-git-hooks --yaml # fetches the full YAML file of the repo of branch
+```
+
+## Github CLI Plugins
+
+Github CLI has a wide-range of 3rd party plugins for example,
+
+### `gh-worktree`
+
+It allows you to create worktree via the CLI
+
+```bash
+gh extension install knqyf263/gh-worktree
 ```
