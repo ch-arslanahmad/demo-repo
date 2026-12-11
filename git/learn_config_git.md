@@ -63,10 +63,20 @@ Others include,
 - configuring merge tool
 - setting up colors for better visibility
 - configuring credential helpers for easier authentication
-- adding a global .gitignore file to ignore common files across all repositories
 
-You can do this by following:
+## Global .gitignore
+
+To ignore files across all your repositories, set up a global ignore file:
+
+```bash
+git config --global core.excludesFile ~/.gitignore_global
+```
+
+This tells Git to use `~/.gitignore_global` as the global ignore file. You can also set it directly in your `.gitconfig`:
 
 ```ini
-# tobeadded
+[core]
+    excludesFile = ~/.gitignore_global
 ```
+
+Note: `.gitkeep` is not a Git feature — it's a common convention where an empty tracked file is created to force an otherwise-empty directory into the repository tree.

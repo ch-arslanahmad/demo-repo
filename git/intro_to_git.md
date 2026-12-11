@@ -37,7 +37,7 @@ The default branch is usually called `main` or `master`.
 
 * **Untracked Files**: Files in your working directory that are not being tracked by Git.
 
-* `.gitignore` - tells which files, folders (or patterns) to ignore in a repo.
+* `.gitignore` - tells which files, folders (or patterns) to ignore in a repo. Examples: `build/` ignores a directory, `*.log` ignores all log files, `!keep.log` keeps a specific log file (note: negation patterns like `!` cannot rescue a file if its parent directory is excluded).
 
 * **Working Directory**: The (actual) files and folders you see in your project folder on your computer. It differs from the (local/remote) repository, which contains the history of changes.
 
