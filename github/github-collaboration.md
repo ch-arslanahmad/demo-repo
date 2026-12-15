@@ -58,6 +58,9 @@ GitHub themselves are encouraging to migrate to Rulesets, so it's better to use 
 1. `Settings` → `Rules` → `Rulesets` → `New ruleset` → `New branch ruleset`
 2. Name it, set Enforcement = Active
 
+<img width="1890" height="2577" alt="branch-rulesets" src="https://github.com/user-attachments/assets/6f694011-3a79-4028-8702-af4e90d5de26" />
+
+
 > [!tip]
 > A ruleset can be imported and exported in JSON.
 
@@ -89,6 +92,9 @@ So what you can do is make the admin the CODEOWNER by making a file at `.github/
 ```text
 * @username1 @username2
 ```
+
+<img width="1561" height="352" alt="codeowner-file-in-repo" src="https://github.com/user-attachments/assets/4d52b0f6-dfb5-4430-bc64-5bc67a610794" />
+
 
 - File must be on the default branch to take effect.
 - The "Require review from Code Owners" setting (ticked above) must be ON, plus at least 1 required approval, otherwise CODEOWNERS is ignored.
