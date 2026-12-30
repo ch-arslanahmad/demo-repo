@@ -22,7 +22,10 @@ You can create one user or organization site per account, as well as unlimited p
 ### Method 1: GitHub Web or Desktop
 
 1. Create a repository on GitHub, either on the web or in GitHub Desktop.
-   - **Web:** Click **New**.
+   - **Web:** Click **New** on the dashboard, or click **+** in the top-right corner and select **New repository**.
+
+     <img width="1294" height="648" alt="GitHub dashboard new repository menu" src="https://github.com/user-attachments/assets/7b7daafb-4f71-4962-87b7-bdfbe888f5bd" />
+
    - **Desktop:** Press `Ctrl+N`, or click **File** and then **New Repository**.
 2. For a main user site, name the repository `username.github.io`, replacing `username` with your exact GitHub username. Make the repository public.
 3. Initialize the repository with a `README.md`.
